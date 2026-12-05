@@ -11,6 +11,11 @@
   (Full step-by-step is in my reply below the code.)
   ═══════════════════════════════════════════════════════════
 -->
+<!-- Loading progress bar: a tiny (676 B) animated SVG. It fills in ~2.4s, then fades out,
+     so visitors see a progress bar first while the banner GIF below it loads.
+     Note: GitHub strips JavaScript from READMEs, so a real on-load swap is not
+     possible; this timed bar + the compressed GIF is the closest equivalent. -->
+<img src="asset/loading-bar.svg" width="100%" height="36" alt="Loading banner..."/>
 <img src="asset/sukuna-banner.gif" width="100%" height="220" style="object-fit:cover;object-position:center;" alt="Sukuna banner"/>
 
 <!-- Language Toggle -->
